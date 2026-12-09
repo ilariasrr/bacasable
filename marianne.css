@@ -1,0 +1,26 @@
+/* Marianne - déclaration des polices pour Brevo
+   Source des fichiers : https://education.gouv.fr/libraries/dsfr/dist/fonts/ */
+
+@font-face {
+  font-family: 'Marianne';
+  font-style: normal;
+  font-weight: 400;
+  src: url('https://education.gouv.fr/libraries/dsfr/dist/fonts/Marianne-Regular.woff2') format('woff2'),
+       url('https://education.gouv.fr/libraries/dsfr/dist/fonts/Marianne-Regular.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'Marianne';
+  font-style: normal;
+  font-weight: 500;
+  src: url('https://education.gouv.fr/libraries/dsfr/dist/fonts/Marianne-Medium.woff2') format('woff2'),
+       url('https://education.gouv.fr/libraries/dsfr/dist/fonts/Marianne-Medium.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'Marianne';
+  font-style: normal;
+  font-weight: 700;
+  src: url('https://education.gouv.fr/libraries/dsfr/dist/fonts/Marianne-Bold.woff2') format('woff2'),
+       url('https://education.gouv.fr/libraries/dsfr/dist/fonts/Marianne-Bold.woff') format('woff');
+}
